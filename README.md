@@ -1,6 +1,6 @@
 ### Asal Mahmodi Nejhad
 ### Focus: Python & Ai
-### Applied Mathematics, Guilan University
+### Computer Science, Guilan University
 
 <!--
 **AssalMahmodi/AssalMahmodi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
