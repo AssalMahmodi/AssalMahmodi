@@ -1,4 +1,4 @@
-### Asal Mahmodi Nejhad
+### Asal Mahmodi 
 ### Focus: Python & Ai
 ### Computer Science, Guilan University
 
